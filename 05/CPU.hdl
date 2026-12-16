@@ -48,8 +48,8 @@ CHIP CPU {
 
     And(a=instruction[15], b=instruction[3], out=writeM);
 
-    Or(a=zr, b=ng, out= zrOrNg);
-    Not(in=zrOrNg, out=ps);
+    Or(a=zr, b=ng, out=zOrN);
+    Not(in=zOrN, out=ps);
     And(a=ps, b=instruction[0], out=jgt);
     And(a=zr, b=instruction[1], out=jeq);
     And(a=ng, b=instruction[2], out=jlt);
