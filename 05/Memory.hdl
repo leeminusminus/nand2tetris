@@ -29,7 +29,7 @@ CHIP Memory {
     Keyboard(out=key);
 
     Or8Way(in=address[0..7], out=inv0);
-    Or8Way(in[0..5]=address[7..12], out=inv1);
+    Or8Way(in[0..5]=address[8..12], out=inv1);
     Or(a=inv0, b=inv1, out=inv);
     Mux16(a=key, b=false, sel=inv, out=rest);
 
